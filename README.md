@@ -1,8 +1,8 @@
 # Blastgate
 
-**Deterministic policy firewall and approval gate for MCP servers and autonomous CLI agents.**
+Decide which tool calls an AI agent can run on its own. Blastgate checks MCP and command-line requests against YAML rules before execution, asks for approval when required, and records decisions in a signed audit log.
 
-Blastgate sits in the critical path of every tool call your agent makes. It checks each call against plain YAML rules *before* it runs, pauses risky ones for a human, and writes a hash-chained, Ed25519-signed audit log of every decision. No model in the loop, no network calls, zero dependencies.
+**Try the demo with Node.js 18 or later.** Watch which calls reach the server, then see how verification detects a changed log entry. [Install the CLI](#install) · [Configure your client](#copy-paste-configs)
 
 ```bash
 npx blastgate demo
