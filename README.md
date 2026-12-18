@@ -17,6 +17,12 @@ npx blastgate demo
 
 ---
 
+**Which calls reached the server?**
+
+![Example for Blastgate. Demo requests, 12 calls. Blocked by policy, 6 calls. Forwarded to server, 6 calls.](docs/atlas-example.png)
+
+Compare the server log with the audit log. Blocked calls should appear only in the audit trail.
+
 ## Why
 
 Background agents now run shell commands, edit files, call APIs and hit databases while nobody is watching. One bad loop or one prompt injection can `DROP TABLE`, `rm -rf`, leak a key, or burn your API budget. Manual review does not scale, coarse permissions are all-or-nothing, and logs only tell you what already happened.
@@ -313,7 +319,7 @@ If you embed Blastgate in a proprietary product, offer it as part of a hosted or
 
 ## Sponsors
 
-Blastgate is built by one maintainer. If it saved you from a bad day, [sponsor it](https://github.com/sponsors/bzucker4).
+Blastgate is built by one maintainer. Help maintain policy examples and test new MCP clients by [sponsoring Blastgate](https://github.com/sponsors/bzucker4).
 
 <!-- sponsor logos go here -->
 
